@@ -1,15 +1,15 @@
 // ==UserScript==
 // @name         FB KillSwitch • v2.8.3 (RU + индикаторы + learn + batch-off)
 // @namespace    fb.killswitch.panel
-// @version      2.8.3-dev1
+// @version      2.8.4.1
+// @updateURL    https://raw.githubusercontent.com/timurvolgaevent/killswitch/main/autokill.user.js
+// @downloadURL  https://raw.githubusercontent.com/timurvolgaevent/killswitch/main/autokill.user.js
 // @description  Быстрый refresh без дублей, Auto-Kill после подтверждённой перерисовки. Компактная RU-панель, выбор кнопки на странице, батч-выключение, верификация кликов и ротация логов.
 // @match        https://www.facebook.com/adsmanager/*
 // @match        https://business.facebook.com/adsmanager/*
 // @match        https://adsmanager.facebook.com/adsmanager/*
 // @run-at       document-idle
 // @grant        none
-// @updateURL    http://localhost:5173/autokill.user.js
-// @downloadURL  http://localhost:5173/autokill.user.js
 // ==/UserScript==
 (function () {
   'use strict';
